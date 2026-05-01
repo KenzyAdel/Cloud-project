@@ -1,0 +1,56 @@
+# ─── OS FILES ────────────────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.fuse_hidden*
+.Trash-*
+
+# ─── EDITORS & IDEs ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*.orig
+
+# ─── NODE.JS ─────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm/
+
+# ─── PYTHON ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# ─── ENVIRONMENT VARIABLES (never commit secrets) ────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── DOCKER ──────────────────────────────────────────────────────────────────
+# Don't commit local override files
+docker-compose.override.yml
+
+# ─── LOGS ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── BUILD OUTPUTS ───────────────────────────────────────────────────────────
+dist/
+build/
+*.out
