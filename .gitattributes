@@ -1,0 +1,27 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Shell scripts MUST use LF (Unix line endings)
+# If a Windows member edits these, Git will keep them as LF
+*.sh text eol=lf
+
+# YAML files must also use LF (Kubernetes and Compose are sensitive to this)
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Dockerfiles must use LF
+Dockerfile text eol=lf
+.dockerignore text eol=lf
+
+# Source code — normalize to LF
+*.js text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# Binary files — never touch these
+*.png binary
+*.jpg binary
+*.ico binary
+*.gz binary
+*.zip binary
